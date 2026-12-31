@@ -99,7 +99,7 @@ python -m app.main
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under [MITNC-1.1](./LICENSE) (MIT + No Capture; source-available, not OSI Open Source).
 
 ---
 
